@@ -49,3 +49,5 @@ public class MainPage {
         return driver.findElements(faqAnswers).get(index).getText();
     }
 }
+
+//PR
